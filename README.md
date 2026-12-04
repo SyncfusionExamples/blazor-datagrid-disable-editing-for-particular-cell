@@ -13,38 +13,37 @@ This sample demonstrates how to disable editing for specific cells in a Syncfusi
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET 10 SDK
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open `DisableEditing-Cell.sln` from the repository root.
-3. Restore all NuGet packages.
-4. Set the startup project to `DisableEditing-Cell` if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`DisableEditing-Cell.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Stay in the repository root, where the project file is located.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `DisableEditing-Cell.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local application URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-- `Components/Pages/Home.razor` — the page that renders the Syncfusion Blazor DataGrid and cancels editing of the Ship Country cell when its value is `INDIA`.
-- `Components/Layout/` — the main layout and navigation menu.
-- `Program.cs` — registers Syncfusion Blazor and the interactive server render mode.
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
